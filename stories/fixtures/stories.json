@@ -229,5 +229,16 @@
     "content": "To become impatient is pointless, since nothing will be revealed until you get the right entry. To look, think and wait is usually rewarded, though not always predictable, and easy to shrug off when not rewarded.",
     "publish_date": "2026-11-21T18:35:38Z"
   }
+},
+{
+  "model": "stories.chapter",
+  "pk": 20,
+  "fields": {
+    "story": 1,
+    "title": "V20",
+    "number": 20,
+    "content": "Maybe\r\nMaybe\r\nMaybe\r\nI don't get it.",
+    "publish_date": "2026-12-01T16:36:47Z"
+  }
 }
 ]
