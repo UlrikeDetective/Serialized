@@ -240,5 +240,16 @@
     "content": "Maybe\r\nMaybe\r\nMaybe\r\nI don't get it.",
     "publish_date": "2026-12-01T16:36:47Z"
   }
+},
+{
+  "model": "stories.chapter",
+  "pk": 21,
+  "fields": {
+    "story": 1,
+    "title": "V21",
+    "number": 21,
+    "content": "To awaken quite alone in a strange town is one of the pleasantest sensations in the world. What's first.\r\n\r\nLogging is for developers; metrics are for operators; traces are for figuring out which team to blame at 3:00 AM. So what I am? May all of the above, maybe non.",
+    "publish_date": "2026-12-11T20:59:28Z"
+  }
 }
 ]
